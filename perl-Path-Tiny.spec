@@ -3,10 +3,10 @@
 Summary:	Perl file path utility
 Name:		perl-%{modname}
 Version:	0.150
-Release:	1
+Release:	2
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Path-Tiny
 Source0:	http://search.cpan.org/CPAN/authors/id/D/DA/DAGOLDEN/%{modname}-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
